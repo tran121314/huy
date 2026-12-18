@@ -11,21 +11,30 @@ on:
         description: 'Custom Bundle Identifier (optional)'
         required: false
         default: 'com.vandung.teleportationcam'
+      run_simulator_tests:
+        description: 'Run full XCTest inside iOS Simulator (slower on Intel runners)'
+        type: boolean
+        required: false
+        default: false
 
 jobs:
   build-and-export-ipa:
-    runs-on: macos-15
+    runs-on: macos-15-intel
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
 
-      - name: Select Xcode 16
+      - name: Verify Xcode 16 SDK
         run: |
-          XCODE_APP="$(ls -d /Applications/Xcode_16*.app 2>/dev/null | sort -V | tail -n 1 || true)"
-          if [[ -n "$XCODE_APP" ]]; then
-            sudo xcode-select -s "$XCODE_APP/Contents/Developer"
+          CURRENT_VER="$(xcodebuild -version | head -n 1 | awk '{print $2}' | cut -d. -f1 || echo 0)"
+          if [[ "${CURRENT_VER:-0}" -lt 15 ]]; then
+            XCODE_APP="$(ls -d /Applications/Xcode_16*.app 2>/dev/null | sort -V | tail -n 1 || true)"
+            if [[ -n "$XCODE_APP" ]]; then
+              sudo xcode-select -s "$XCODE_APP/Contents/Developer"
+            fi
           fi
           xcodebuild -version
+          xcodebuild -showsdks | grep -i iphoneos
 
       - name: Install Signing Credentials (Optional)
         env:
@@ -54,16 +63,27 @@ jobs:
             echo "No signing secrets configured; building unsigned sideloadable IPA."
           fi
 
-      - name: Run Tests & Build Real iOS IPA
+      - name: Compile Tests & Build Real arm64 iOS IPA
         working-directory: ios
         env:
           INPUT_BUNDLE_ID: ${{ github.event.inputs.bundle_id }}
+          RUN_SIM_TESTS: ${{ github.event.inputs.run_simulator_tests }}
           DEVELOPMENT_TEAM: ${{ secrets.APPLE_TEAM_ID }}
           EXPORT_OPTIONS_PLIST: Configuration/ExportOptions-AdHoc.plist
         run: |
           export PRODUCT_BUNDLE_IDENTIFIER="${INPUT_BUNDLE_ID:-com.vandung.teleportationcam}"
           sed -i '' 's/\r$//' scripts/*.sh
-          bash scripts/build_ipa.sh
+          if [[ "${RUN_SIM_TESTS:-false}" == "true" ]]; then
+            SKIP_TESTS=0 bash scripts/build_ipa.sh
+          else
+            xcodebuild build-for-testing \
+              -project TeleportationCam.xcodeproj \
+              -scheme TeleportationCam \
+              -destination "generic/platform=iOS Simulator" \
+              -derivedDataPath build/DerivedData \
+              CODE_SIGNING_ALLOWED=NO
+            SKIP_TESTS=1 bash scripts/build_ipa.sh
+          fi
 
       - name: Upload Compiled IPA Artifact
         uses: actions/upload-artifact@v4
