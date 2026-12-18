@@ -1,0 +1,589 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		BF15053664C54D599CB45D0C /* Assets.xcassets */ = {isa = PBXBuildFile; fileRef = 71182D0046066B54F1FB602C /* Assets.xcassets */; };
+		C42FAC4A52B8C07FC4B56070 /* PipelineCoordinator+BackgroundActions.swift */ = {isa = PBXBuildFile; fileRef = 976DB09F8B5E3F9CB5882F65 /* PipelineCoordinator+BackgroundActions.swift */; };
+		C28F2A21BACDC551B61F2B51 /* PipelineCoordinator+FrameProcessing.swift */ = {isa = PBXBuildFile; fileRef = 4DDD4E3E64F6452C1021AD36 /* PipelineCoordinator+FrameProcessing.swift */; };
+		79C782F3C417106B5EAF03A1 /* PipelineCoordinator.swift */ = {isa = PBXBuildFile; fileRef = 0D09B0CD714B94FF82665814 /* PipelineCoordinator.swift */; };
+		7E493F08070C8F9D8D5D8EFD /* TeleportationCamApp.swift */ = {isa = PBXBuildFile; fileRef = A0863DEF3554C8569D383F97 /* TeleportationCamApp.swift */; };
+		CDCA83D03813A249068921D6 /* SoundEffectEngine.swift */ = {isa = PBXBuildFile; fileRef = 3F2AA53533405703B6292BB8 /* SoundEffectEngine.swift */; };
+		303279805705FF02C92DA935 /* BackgroundEngine.swift */ = {isa = PBXBuildFile; fileRef = CC4638F340F29B34EA447946 /* BackgroundEngine.swift */; };
+		F0CEF5018CCBD347897FB696 /* BackgroundLightingAdapter.swift */ = {isa = PBXBuildFile; fileRef = B7DFD9EA809CF5174BAC67CF /* BackgroundLightingAdapter.swift */; };
+		B907B776083B9BB35EEA7489 /* DynamicBackgroundEngine.swift */ = {isa = PBXBuildFile; fileRef = 89A8F181EE00F5E087C87A9B /* DynamicBackgroundEngine.swift */; };
+		2FE502640BE5CC77018E1BCA /* FixedBackgroundCapturer.swift */ = {isa = PBXBuildFile; fileRef = 68067FB4301B5DBF374D9924 /* FixedBackgroundCapturer.swift */; };
+		B2EE6576FE097C843B2C862E /* InPlaceRoomScanner.swift */ = {isa = PBXBuildFile; fileRef = 56DA167C3A71B41F77900951 /* InPlaceRoomScanner.swift */; };
+		F476E2ADBF71EF1809408B86 /* PanoramaBackgroundScanner.swift */ = {isa = PBXBuildFile; fileRef = F05597236BA5912C160A8EDA /* PanoramaBackgroundScanner.swift */; };
+		8560F1FB9FF9AA414A58C6CF /* CameraDeviceManager.swift */ = {isa = PBXBuildFile; fileRef = D4AFFE81B4F383ACA3F933B7 /* CameraDeviceManager.swift */; };
+		1CF8B214C96FD3AFAD16BE1B /* CameraEngine.swift */ = {isa = PBXBuildFile; fileRef = D2E6BB7B5A9F88D720AF6290 /* CameraEngine.swift */; };
+		5718FA137096557F89999349 /* CameraMovementDetector.swift */ = {isa = PBXBuildFile; fileRef = 95C552773E4B983776C16CA3 /* CameraMovementDetector.swift */; };
+		3895FCD0171D54E0F3B73302 /* CanonicalTypes.swift */ = {isa = PBXBuildFile; fileRef = D74269F64D55E4AD25334944 /* CanonicalTypes.swift */; };
+		C0DE9BA2A90237282D222EA3 /* OrientationNormalizer.swift */ = {isa = PBXBuildFile; fileRef = 2CF4BB14C0C68A8051DE3140 /* OrientationNormalizer.swift */; };
+		FDC479953F84DEB092EE7A5B /* InstantTransmissionEngine.swift */ = {isa = PBXBuildFile; fileRef = 57B1548BA47E4A23C4E3C60A /* InstantTransmissionEngine.swift */; };
+		0432CD0BD2DD3031AF61AAF4 /* GestureGeometry.swift */ = {isa = PBXBuildFile; fileRef = E8A45AC566822308D1CAECC0 /* GestureGeometry.swift */; };
+		EDC2EAF70FF6F7D6BC6B7487 /* GestureStateMachine.swift */ = {isa = PBXBuildFile; fileRef = 8EEF69208AA95F2D17529964 /* GestureStateMachine.swift */; };
+		483449BC9913538BABE03DA1 /* AdaptiveQualityController.swift */ = {isa = PBXBuildFile; fileRef = 10D1510A7F3DE55EAF23A32E /* AdaptiveQualityController.swift */; };
+		EA0A284B45015F75037652CD /* PerformanceMonitor.swift */ = {isa = PBXBuildFile; fileRef = A8E49DF1BEAF9A94A3D627BA /* PerformanceMonitor.swift */; };
+		22CD3D8BE472A4489E48007A /* PrivacyGuard.swift */ = {isa = PBXBuildFile; fileRef = 7FE92BFD30388718D34D1364 /* PrivacyGuard.swift */; };
+		32433AEFB56F740C7469D3B1 /* FrameCompositor.swift */ = {isa = PBXBuildFile; fileRef = 7E58080B6C875A3195C11910 /* FrameCompositor.swift */; };
+		551EEF7C2585F4B3286F5448 /* TeleportationShaders.metal */ = {isa = PBXBuildFile; fileRef = D04DA841EFBF93EF9BD01199 /* TeleportationShaders.metal */; };
+		7F3C3F720451B58530DB0D67 /* PersonSegmentationEngine.swift */ = {isa = PBXBuildFile; fileRef = 97B823B0B1D9918053F66907 /* PersonSegmentationEngine.swift */; };
+		5C48EC94913A14B17FC22A0D /* AppSettings.swift */ = {isa = PBXBuildFile; fileRef = D31E561A41D3B0729A3B1B3C /* AppSettings.swift */; };
+		E39572E57A1192ACD73B9C28 /* SpatialBackgroundEngine.swift */ = {isa = PBXBuildFile; fileRef = FC7B6B3EFE56D69C0A2F6BAD /* SpatialBackgroundEngine.swift */; };
+		8FAF6E1EADD3E78B8D26B59E /* SpatialCapabilityChecker.swift */ = {isa = PBXBuildFile; fileRef = 401C0CDB18CB592B06374BE4 /* SpatialCapabilityChecker.swift */; };
+		0890A2B9D05DA232C96C3E3C /* BackgroundRepository.swift */ = {isa = PBXBuildFile; fileRef = 5872E36F12BD7D561D493A7C /* BackgroundRepository.swift */; };
+		E4F7CD13B349A6A83C1CC9AC /* VideoExportManager.swift */ = {isa = PBXBuildFile; fileRef = 24F76E38EC4465EDFCEBD186 /* VideoExportManager.swift */; };
+		15DF010074075B355652ADDC /* LivePreviewView.swift */ = {isa = PBXBuildFile; fileRef = BBFB1C9564C32BF8867BA962 /* LivePreviewView.swift */; };
+		EDEBE0EFD797FB8C144ADEDC /* BackgroundManagerView.swift */ = {isa = PBXBuildFile; fileRef = EFB45C4DA57D3CC35722FDD9 /* BackgroundManagerView.swift */; };
+		A863759A28487B45DDC4B9CF /* GalleryExportView.swift */ = {isa = PBXBuildFile; fileRef = 4C05B5451DCFC258C94593DD /* GalleryExportView.swift */; };
+		9D6A4286841C1053DCACD925 /* HomeCameraView.swift */ = {isa = PBXBuildFile; fileRef = 0971C110A5BADF01B1B59288 /* HomeCameraView.swift */; };
+		282A40A0E634936E65B1938F /* MainTabView.swift */ = {isa = PBXBuildFile; fileRef = 42D23450C2007688E7CDB27D /* MainTabView.swift */; };
+		ED983891C16462D923DCF801 /* SettingsView.swift */ = {isa = PBXBuildFile; fileRef = CE66C79B87D22E5E70FFC20F /* SettingsView.swift */; };
+		A913F955C6FF9B3C7D6E0A38 /* AppTheme.swift */ = {isa = PBXBuildFile; fileRef = FF060A6D7403DD952582D112 /* AppTheme.swift */; };
+		0675874D9C15AFF36075DE10 /* AppleVisionProvider.swift */ = {isa = PBXBuildFile; fileRef = F0DEA52DDACE58A6DC6DF83E /* AppleVisionProvider.swift */; };
+		91CC6F4FF0D9A222D3F0C792 /* MediaPipeVisionAdapter.swift */ = {isa = PBXBuildFile; fileRef = 720763BCAA95D76F7A310804 /* MediaPipeVisionAdapter.swift */; };
+		92C5287C4374C91BBB60E834 /* BackgroundTests.swift */ = {isa = PBXBuildFile; fileRef = C8F5358E3D9DB94FC2027566 /* BackgroundTests.swift */; };
+		80B3B650181E6986B2410B3E /* GestureTests.swift */ = {isa = PBXBuildFile; fileRef = 829F1F43597451F52FA965F9 /* GestureTests.swift */; };
+		E640C2589C41D76616F27AD6 /* OrientationTests.swift */ = {isa = PBXBuildFile; fileRef = 92F9B5DADA5AD0246192EFEF /* OrientationTests.swift */; };
+		6DF4E4AAC1A1BA7E8926030C /* PerformanceTests.swift */ = {isa = PBXBuildFile; fileRef = AC42620563F798FCFB8F0384 /* PerformanceTests.swift */; };
+		76431D3F105286DFA178AECF /* PrivacyTests.swift */ = {isa = PBXBuildFile; fileRef = 8416DAB8B41ADD5D8292D232 /* PrivacyTests.swift */; };
+		DDA957523D5DDDE7CB7A5F03 /* TeleportationCamUITests.swift */ = {isa = PBXBuildFile; fileRef = 35C310DFD2DC40B5A9299910 /* TeleportationCamUITests.swift */; };
+		39C5F25310771C0E9ADF6E78 /* AVFoundation.framework */ = {isa = PBXBuildFile; fileRef = EDEF6E74797027D2A92ADE24 /* AVFoundation.framework */; };
+		E2B8CC3A3DD78B9AE83D3E94 /* Vision.framework */ = {isa = PBXBuildFile; fileRef = 443E00B61F03FFCEC1903978 /* Vision.framework */; };
+		BB6D8D85D68103A70D1644DE /* ARKit.framework */ = {isa = PBXBuildFile; fileRef = A13F87015858306A0D200310 /* ARKit.framework */; };
+		A2EB031544AF3E9C738EDBFD /* CoreMotion.framework */ = {isa = PBXBuildFile; fileRef = 12058902EB69ED9943A98A48 /* CoreMotion.framework */; };
+		CB178EBD8CBD72E75C56951C /* Metal.framework */ = {isa = PBXBuildFile; fileRef = B6796D8C31DE485F365AC49A /* Metal.framework */; };
+		0F9F22457CD8EB76EA5D22C4 /* MetalKit.framework */ = {isa = PBXBuildFile; fileRef = C950EBC2E3F88EF46D3B13CB /* MetalKit.framework */; };
+		3638EE3C21D9927011D63F8E /* CoreImage.framework */ = {isa = PBXBuildFile; fileRef = AC2446436B7AE5A9EC884AD4 /* CoreImage.framework */; };
+		5051BF5A69ADB97E1378CE09 /* Accelerate.framework */ = {isa = PBXBuildFile; fileRef = 92B1FED2DBA6139B05776B6B /* Accelerate.framework */; };
+		300F36210CB2E2F6402CA316 /* Photos.framework */ = {isa = PBXBuildFile; fileRef = 4D07B0839F6468C51E41F0CC /* Photos.framework */; };
+		F8B9B46CD81DEAC6E4C8DC2D /* AudioToolbox.framework */ = {isa = PBXBuildFile; fileRef = 2EE4D479CE80D8D5624CC344 /* AudioToolbox.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		11809352A555BC659DD7F622 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 271192A5C5AF50414E544EC2 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = DA128D90F866AEE701B7D4C4;
+			remoteInfo = TeleportationCam;
+		};
+		FF353E983866995CDA64642B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 271192A5C5AF50414E544EC2 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = DA128D90F866AEE701B7D4C4;
+			remoteInfo = TeleportationCam;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		DB649D8E7D609922D627B5AA /* TeleportationCam.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TeleportationCam.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		6CA807581BE521CB565C2930 /* TeleportationCamTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TeleportationCamTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		95AB7E1BFE6F95FEC5CB39FE /* TeleportationCamUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TeleportationCamUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		D316B3168E48F0A882DDA866 /* Debug.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; name = "Debug.xcconfig"; path = "Configuration/Debug.xcconfig"; sourceTree = SOURCE_ROOT; };
+		240128E4B8ADBD5342F8590A /* Release.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; name = "Release.xcconfig"; path = "Configuration/Release.xcconfig"; sourceTree = SOURCE_ROOT; };
+		FAB2BF4813B14D240EA2AE2A /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; name = "Info.plist"; path = "TeleportationCam/Resources/Info.plist"; sourceTree = SOURCE_ROOT; };
+		71182D0046066B54F1FB602C /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = "Assets.xcassets"; path = "TeleportationCam/Resources/Assets.xcassets"; sourceTree = SOURCE_ROOT; };
+		976DB09F8B5E3F9CB5882F65 /* PipelineCoordinator+BackgroundActions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "PipelineCoordinator+BackgroundActions.swift"; path = "TeleportationCam/App/PipelineCoordinator+BackgroundActions.swift"; sourceTree = SOURCE_ROOT; };
+		4DDD4E3E64F6452C1021AD36 /* PipelineCoordinator+FrameProcessing.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "PipelineCoordinator+FrameProcessing.swift"; path = "TeleportationCam/App/PipelineCoordinator+FrameProcessing.swift"; sourceTree = SOURCE_ROOT; };
+		0D09B0CD714B94FF82665814 /* PipelineCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "PipelineCoordinator.swift"; path = "TeleportationCam/App/PipelineCoordinator.swift"; sourceTree = SOURCE_ROOT; };
+		A0863DEF3554C8569D383F97 /* TeleportationCamApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "TeleportationCamApp.swift"; path = "TeleportationCam/App/TeleportationCamApp.swift"; sourceTree = SOURCE_ROOT; };
+		3F2AA53533405703B6292BB8 /* SoundEffectEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "SoundEffectEngine.swift"; path = "TeleportationCam/Audio/SoundEffectEngine.swift"; sourceTree = SOURCE_ROOT; };
+		CC4638F340F29B34EA447946 /* BackgroundEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "BackgroundEngine.swift"; path = "TeleportationCam/Background/BackgroundEngine.swift"; sourceTree = SOURCE_ROOT; };
+		B7DFD9EA809CF5174BAC67CF /* BackgroundLightingAdapter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "BackgroundLightingAdapter.swift"; path = "TeleportationCam/Background/BackgroundLightingAdapter.swift"; sourceTree = SOURCE_ROOT; };
+		89A8F181EE00F5E087C87A9B /* DynamicBackgroundEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "DynamicBackgroundEngine.swift"; path = "TeleportationCam/Background/DynamicBackgroundEngine.swift"; sourceTree = SOURCE_ROOT; };
+		68067FB4301B5DBF374D9924 /* FixedBackgroundCapturer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "FixedBackgroundCapturer.swift"; path = "TeleportationCam/Background/FixedBackgroundCapturer.swift"; sourceTree = SOURCE_ROOT; };
+		56DA167C3A71B41F77900951 /* InPlaceRoomScanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "InPlaceRoomScanner.swift"; path = "TeleportationCam/Background/InPlaceRoomScanner.swift"; sourceTree = SOURCE_ROOT; };
+		F05597236BA5912C160A8EDA /* PanoramaBackgroundScanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "PanoramaBackgroundScanner.swift"; path = "TeleportationCam/Background/PanoramaBackgroundScanner.swift"; sourceTree = SOURCE_ROOT; };
+		D4AFFE81B4F383ACA3F933B7 /* CameraDeviceManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "CameraDeviceManager.swift"; path = "TeleportationCam/Camera/CameraDeviceManager.swift"; sourceTree = SOURCE_ROOT; };
+		D2E6BB7B5A9F88D720AF6290 /* CameraEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "CameraEngine.swift"; path = "TeleportationCam/Camera/CameraEngine.swift"; sourceTree = SOURCE_ROOT; };
+		95C552773E4B983776C16CA3 /* CameraMovementDetector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "CameraMovementDetector.swift"; path = "TeleportationCam/CameraTracking/CameraMovementDetector.swift"; sourceTree = SOURCE_ROOT; };
+		D74269F64D55E4AD25334944 /* CanonicalTypes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "CanonicalTypes.swift"; path = "TeleportationCam/Core/CanonicalTypes.swift"; sourceTree = SOURCE_ROOT; };
+		2CF4BB14C0C68A8051DE3140 /* OrientationNormalizer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "OrientationNormalizer.swift"; path = "TeleportationCam/Core/OrientationNormalizer.swift"; sourceTree = SOURCE_ROOT; };
+		57B1548BA47E4A23C4E3C60A /* InstantTransmissionEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "InstantTransmissionEngine.swift"; path = "TeleportationCam/Effects/InstantTransmissionEngine.swift"; sourceTree = SOURCE_ROOT; };
+		E8A45AC566822308D1CAECC0 /* GestureGeometry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "GestureGeometry.swift"; path = "TeleportationCam/Gesture/GestureGeometry.swift"; sourceTree = SOURCE_ROOT; };
+		8EEF69208AA95F2D17529964 /* GestureStateMachine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "GestureStateMachine.swift"; path = "TeleportationCam/Gesture/GestureStateMachine.swift"; sourceTree = SOURCE_ROOT; };
+		10D1510A7F3DE55EAF23A32E /* AdaptiveQualityController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "AdaptiveQualityController.swift"; path = "TeleportationCam/Performance/AdaptiveQualityController.swift"; sourceTree = SOURCE_ROOT; };
+		A8E49DF1BEAF9A94A3D627BA /* PerformanceMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "PerformanceMonitor.swift"; path = "TeleportationCam/Performance/PerformanceMonitor.swift"; sourceTree = SOURCE_ROOT; };
+		7FE92BFD30388718D34D1364 /* PrivacyGuard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "PrivacyGuard.swift"; path = "TeleportationCam/Privacy/PrivacyGuard.swift"; sourceTree = SOURCE_ROOT; };
+		7E58080B6C875A3195C11910 /* FrameCompositor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "FrameCompositor.swift"; path = "TeleportationCam/Rendering/FrameCompositor.swift"; sourceTree = SOURCE_ROOT; };
+		D04DA841EFBF93EF9BD01199 /* TeleportationShaders.metal */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.metal; name = "TeleportationShaders.metal"; path = "TeleportationCam/Rendering/TeleportationShaders.metal"; sourceTree = SOURCE_ROOT; };
+		97B823B0B1D9918053F66907 /* PersonSegmentationEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "PersonSegmentationEngine.swift"; path = "TeleportationCam/Segmentation/PersonSegmentationEngine.swift"; sourceTree = SOURCE_ROOT; };
+		D31E561A41D3B0729A3B1B3C /* AppSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "AppSettings.swift"; path = "TeleportationCam/Settings/AppSettings.swift"; sourceTree = SOURCE_ROOT; };
+		FC7B6B3EFE56D69C0A2F6BAD /* SpatialBackgroundEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "SpatialBackgroundEngine.swift"; path = "TeleportationCam/Spatial/SpatialBackgroundEngine.swift"; sourceTree = SOURCE_ROOT; };
+		401C0CDB18CB592B06374BE4 /* SpatialCapabilityChecker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "SpatialCapabilityChecker.swift"; path = "TeleportationCam/Spatial/SpatialCapabilityChecker.swift"; sourceTree = SOURCE_ROOT; };
+		5872E36F12BD7D561D493A7C /* BackgroundRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "BackgroundRepository.swift"; path = "TeleportationCam/Storage/BackgroundRepository.swift"; sourceTree = SOURCE_ROOT; };
+		24F76E38EC4465EDFCEBD186 /* VideoExportManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "VideoExportManager.swift"; path = "TeleportationCam/Storage/VideoExportManager.swift"; sourceTree = SOURCE_ROOT; };
+		BBFB1C9564C32BF8867BA962 /* LivePreviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "LivePreviewView.swift"; path = "TeleportationCam/UI/Components/LivePreviewView.swift"; sourceTree = SOURCE_ROOT; };
+		EFB45C4DA57D3CC35722FDD9 /* BackgroundManagerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "BackgroundManagerView.swift"; path = "TeleportationCam/UI/Screens/BackgroundManagerView.swift"; sourceTree = SOURCE_ROOT; };
+		4C05B5451DCFC258C94593DD /* GalleryExportView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "GalleryExportView.swift"; path = "TeleportationCam/UI/Screens/GalleryExportView.swift"; sourceTree = SOURCE_ROOT; };
+		0971C110A5BADF01B1B59288 /* HomeCameraView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "HomeCameraView.swift"; path = "TeleportationCam/UI/Screens/HomeCameraView.swift"; sourceTree = SOURCE_ROOT; };
+		42D23450C2007688E7CDB27D /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "MainTabView.swift"; path = "TeleportationCam/UI/Screens/MainTabView.swift"; sourceTree = SOURCE_ROOT; };
+		CE66C79B87D22E5E70FFC20F /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "SettingsView.swift"; path = "TeleportationCam/UI/Screens/SettingsView.swift"; sourceTree = SOURCE_ROOT; };
+		FF060A6D7403DD952582D112 /* AppTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "AppTheme.swift"; path = "TeleportationCam/UI/Theme/AppTheme.swift"; sourceTree = SOURCE_ROOT; };
+		F0DEA52DDACE58A6DC6DF83E /* AppleVisionProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "AppleVisionProvider.swift"; path = "TeleportationCam/Vision/AppleVisionProvider.swift"; sourceTree = SOURCE_ROOT; };
+		720763BCAA95D76F7A310804 /* MediaPipeVisionAdapter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "MediaPipeVisionAdapter.swift"; path = "TeleportationCam/Vision/MediaPipeVisionAdapter.swift"; sourceTree = SOURCE_ROOT; };
+		C8F5358E3D9DB94FC2027566 /* BackgroundTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "BackgroundTests.swift"; path = "TeleportationCamTests/BackgroundTests.swift"; sourceTree = SOURCE_ROOT; };
+		829F1F43597451F52FA965F9 /* GestureTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "GestureTests.swift"; path = "TeleportationCamTests/GestureTests.swift"; sourceTree = SOURCE_ROOT; };
+		92F9B5DADA5AD0246192EFEF /* OrientationTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "OrientationTests.swift"; path = "TeleportationCamTests/OrientationTests.swift"; sourceTree = SOURCE_ROOT; };
+		AC42620563F798FCFB8F0384 /* PerformanceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "PerformanceTests.swift"; path = "TeleportationCamTests/PerformanceTests.swift"; sourceTree = SOURCE_ROOT; };
+		8416DAB8B41ADD5D8292D232 /* PrivacyTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "PrivacyTests.swift"; path = "TeleportationCamTests/PrivacyTests.swift"; sourceTree = SOURCE_ROOT; };
+		35C310DFD2DC40B5A9299910 /* TeleportationCamUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "TeleportationCamUITests.swift"; path = "TeleportationCamUITests/TeleportationCamUITests.swift"; sourceTree = SOURCE_ROOT; };
+		EDEF6E74797027D2A92ADE24 /* AVFoundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = "AVFoundation.framework"; path = "System/Library/Frameworks/AVFoundation.framework"; sourceTree = SDKROOT; };
+		443E00B61F03FFCEC1903978 /* Vision.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = "Vision.framework"; path = "System/Library/Frameworks/Vision.framework"; sourceTree = SDKROOT; };
+		A13F87015858306A0D200310 /* ARKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = "ARKit.framework"; path = "System/Library/Frameworks/ARKit.framework"; sourceTree = SDKROOT; };
+		12058902EB69ED9943A98A48 /* CoreMotion.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = "CoreMotion.framework"; path = "System/Library/Frameworks/CoreMotion.framework"; sourceTree = SDKROOT; };
+		B6796D8C31DE485F365AC49A /* Metal.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = "Metal.framework"; path = "System/Library/Frameworks/Metal.framework"; sourceTree = SDKROOT; };
+		C950EBC2E3F88EF46D3B13CB /* MetalKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = "MetalKit.framework"; path = "System/Library/Frameworks/MetalKit.framework"; sourceTree = SDKROOT; };
+		AC2446436B7AE5A9EC884AD4 /* CoreImage.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = "CoreImage.framework"; path = "System/Library/Frameworks/CoreImage.framework"; sourceTree = SDKROOT; };
+		92B1FED2DBA6139B05776B6B /* Accelerate.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = "Accelerate.framework"; path = "System/Library/Frameworks/Accelerate.framework"; sourceTree = SDKROOT; };
+		4D07B0839F6468C51E41F0CC /* Photos.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = "Photos.framework"; path = "System/Library/Frameworks/Photos.framework"; sourceTree = SDKROOT; };
+		2EE4D479CE80D8D5624CC344 /* AudioToolbox.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = "AudioToolbox.framework"; path = "System/Library/Frameworks/AudioToolbox.framework"; sourceTree = SDKROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		F001BC2AF9EB5498B3360756 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				39C5F25310771C0E9ADF6E78 /* AVFoundation.framework */,
+				E2B8CC3A3DD78B9AE83D3E94 /* Vision.framework */,
+				BB6D8D85D68103A70D1644DE /* ARKit.framework */,
+				A2EB031544AF3E9C738EDBFD /* CoreMotion.framework */,
+				CB178EBD8CBD72E75C56951C /* Metal.framework */,
+				0F9F22457CD8EB76EA5D22C4 /* MetalKit.framework */,
+				3638EE3C21D9927011D63F8E /* CoreImage.framework */,
+				5051BF5A69ADB97E1378CE09 /* Accelerate.framework */,
+				300F36210CB2E2F6402CA316 /* Photos.framework */,
+				F8B9B46CD81DEAC6E4C8DC2D /* AudioToolbox.framework */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		ADCF10F76EBF2A74473E9DC4 = {
+			isa = PBXGroup;
+			children = (
+				E7D8374B4D83590810CC4178 /* TeleportationCam */,
+				4C48C96C850AEB896CFE376B /* TeleportationCamTests */,
+				CE5D6C30F1F1C05E39689970 /* TeleportationCamUITests */,
+				C23108729D1809B8323E9806 /* Configuration */,
+				2D17C89EB2C5B87E8B0EC3B6 /* Frameworks */,
+				5151B46607EBC8890D8DFCC2 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		E7D8374B4D83590810CC4178 /* TeleportationCam */ = {
+			isa = PBXGroup;
+			children = (
+				71182D0046066B54F1FB602C /* Assets.xcassets */,
+				FAB2BF4813B14D240EA2AE2A /* Info.plist */,
+				976DB09F8B5E3F9CB5882F65 /* PipelineCoordinator+BackgroundActions.swift */,
+				4DDD4E3E64F6452C1021AD36 /* PipelineCoordinator+FrameProcessing.swift */,
+				0D09B0CD714B94FF82665814 /* PipelineCoordinator.swift */,
+				A0863DEF3554C8569D383F97 /* TeleportationCamApp.swift */,
+				3F2AA53533405703B6292BB8 /* SoundEffectEngine.swift */,
+				CC4638F340F29B34EA447946 /* BackgroundEngine.swift */,
+				B7DFD9EA809CF5174BAC67CF /* BackgroundLightingAdapter.swift */,
+				89A8F181EE00F5E087C87A9B /* DynamicBackgroundEngine.swift */,
+				68067FB4301B5DBF374D9924 /* FixedBackgroundCapturer.swift */,
+				56DA167C3A71B41F77900951 /* InPlaceRoomScanner.swift */,
+				F05597236BA5912C160A8EDA /* PanoramaBackgroundScanner.swift */,
+				D4AFFE81B4F383ACA3F933B7 /* CameraDeviceManager.swift */,
+				D2E6BB7B5A9F88D720AF6290 /* CameraEngine.swift */,
+				95C552773E4B983776C16CA3 /* CameraMovementDetector.swift */,
+				D74269F64D55E4AD25334944 /* CanonicalTypes.swift */,
+				2CF4BB14C0C68A8051DE3140 /* OrientationNormalizer.swift */,
+				57B1548BA47E4A23C4E3C60A /* InstantTransmissionEngine.swift */,
+				E8A45AC566822308D1CAECC0 /* GestureGeometry.swift */,
+				8EEF69208AA95F2D17529964 /* GestureStateMachine.swift */,
+				10D1510A7F3DE55EAF23A32E /* AdaptiveQualityController.swift */,
+				A8E49DF1BEAF9A94A3D627BA /* PerformanceMonitor.swift */,
+				7FE92BFD30388718D34D1364 /* PrivacyGuard.swift */,
+				7E58080B6C875A3195C11910 /* FrameCompositor.swift */,
+				D04DA841EFBF93EF9BD01199 /* TeleportationShaders.metal */,
+				97B823B0B1D9918053F66907 /* PersonSegmentationEngine.swift */,
+				D31E561A41D3B0729A3B1B3C /* AppSettings.swift */,
+				FC7B6B3EFE56D69C0A2F6BAD /* SpatialBackgroundEngine.swift */,
+				401C0CDB18CB592B06374BE4 /* SpatialCapabilityChecker.swift */,
+				5872E36F12BD7D561D493A7C /* BackgroundRepository.swift */,
+				24F76E38EC4465EDFCEBD186 /* VideoExportManager.swift */,
+				BBFB1C9564C32BF8867BA962 /* LivePreviewView.swift */,
+				EFB45C4DA57D3CC35722FDD9 /* BackgroundManagerView.swift */,
+				4C05B5451DCFC258C94593DD /* GalleryExportView.swift */,
+				0971C110A5BADF01B1B59288 /* HomeCameraView.swift */,
+				42D23450C2007688E7CDB27D /* MainTabView.swift */,
+				CE66C79B87D22E5E70FFC20F /* SettingsView.swift */,
+				FF060A6D7403DD952582D112 /* AppTheme.swift */,
+				F0DEA52DDACE58A6DC6DF83E /* AppleVisionProvider.swift */,
+				720763BCAA95D76F7A310804 /* MediaPipeVisionAdapter.swift */,
+			);
+			sourceTree = "<group>";
+		};
+		4C48C96C850AEB896CFE376B /* TeleportationCamTests */ = {
+			isa = PBXGroup;
+			children = (
+				C8F5358E3D9DB94FC2027566 /* BackgroundTests.swift */,
+				829F1F43597451F52FA965F9 /* GestureTests.swift */,
+				92F9B5DADA5AD0246192EFEF /* OrientationTests.swift */,
+				AC42620563F798FCFB8F0384 /* PerformanceTests.swift */,
+				8416DAB8B41ADD5D8292D232 /* PrivacyTests.swift */,
+			);
+			sourceTree = "<group>";
+		};
+		CE5D6C30F1F1C05E39689970 /* TeleportationCamUITests */ = {
+			isa = PBXGroup;
+			children = (
+				35C310DFD2DC40B5A9299910 /* TeleportationCamUITests.swift */,
+			);
+			sourceTree = "<group>";
+		};
+		C23108729D1809B8323E9806 /* Configuration */ = {
+			isa = PBXGroup;
+			children = (
+				D316B3168E48F0A882DDA866 /* Debug.xcconfig */,
+				240128E4B8ADBD5342F8590A /* Release.xcconfig */,
+			);
+			sourceTree = "<group>";
+		};
+		2D17C89EB2C5B87E8B0EC3B6 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				EDEF6E74797027D2A92ADE24 /* AVFoundation.framework */,
+				443E00B61F03FFCEC1903978 /* Vision.framework */,
+				A13F87015858306A0D200310 /* ARKit.framework */,
+				12058902EB69ED9943A98A48 /* CoreMotion.framework */,
+				B6796D8C31DE485F365AC49A /* Metal.framework */,
+				C950EBC2E3F88EF46D3B13CB /* MetalKit.framework */,
+				AC2446436B7AE5A9EC884AD4 /* CoreImage.framework */,
+				92B1FED2DBA6139B05776B6B /* Accelerate.framework */,
+				4D07B0839F6468C51E41F0CC /* Photos.framework */,
+				2EE4D479CE80D8D5624CC344 /* AudioToolbox.framework */,
+			);
+			sourceTree = "<group>";
+		};
+		5151B46607EBC8890D8DFCC2 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				DB649D8E7D609922D627B5AA /* TeleportationCam.app */,
+				6CA807581BE521CB565C2930 /* TeleportationCamTests.xctest */,
+				95AB7E1BFE6F95FEC5CB39FE /* TeleportationCamUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		DA128D90F866AEE701B7D4C4 /* TeleportationCam */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 23746EFE221170E24101FE05 /* Build configuration list for PBXNativeTarget "TeleportationCam" */;
+			buildPhases = (
+				8682261519D15BD64A9E5D31 /* Sources */,
+				F001BC2AF9EB5498B3360756 /* Frameworks */,
+				E28FAD8F60ECDED9B4AD087A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TeleportationCam;
+			productName = TeleportationCam;
+			productReference = DB649D8E7D609922D627B5AA /* TeleportationCam.app */;
+			productType = "com.apple.product-type.application";
+		};
+		6425DB7A8F311B3E829D73E9 /* TeleportationCamTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D2BE3DDC22BFECC3C59645DA /* Build configuration list for PBXNativeTarget "TeleportationCamTests" */;
+			buildPhases = (
+				B6F43314D0693B2B792DAE17 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				AC56FEA34320AF0CEBFE18E6 /* PBXTargetDependency */,
+			);
+			name = TeleportationCamTests;
+			productName = TeleportationCamTests;
+			productReference = 6CA807581BE521CB565C2930 /* TeleportationCamTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		72619D5233E8108DED7102CE /* TeleportationCamUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = EAA76AFA103537F6EE93441F /* Build configuration list for PBXNativeTarget "TeleportationCamUITests" */;
+			buildPhases = (
+				423EFCB277D7681AE02FDA70 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				8B7B95C538CFBADCE52AE1C8 /* PBXTargetDependency */,
+			);
+			name = TeleportationCamUITests;
+			productName = TeleportationCamUITests;
+			productReference = 95AB7E1BFE6F95FEC5CB39FE /* TeleportationCamUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		271192A5C5AF50414E544EC2 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = 3D29D9F3A882C4202964FB56 /* Build configuration list for PBXProject "TeleportationCam" */;
+			compatibilityVersion = "Xcode 15.0";
+			developmentRegion = vi;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				vi,
+				en,
+				Base,
+			);
+			mainGroup = ADCF10F76EBF2A74473E9DC4;
+			productRefGroup = 5151B46607EBC8890D8DFCC2 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				DA128D90F866AEE701B7D4C4 /* TeleportationCam */,
+				6425DB7A8F311B3E829D73E9 /* TeleportationCamTests */,
+				72619D5233E8108DED7102CE /* TeleportationCamUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		E28FAD8F60ECDED9B4AD087A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BF15053664C54D599CB45D0C /* Assets.xcassets */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		8682261519D15BD64A9E5D31 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C42FAC4A52B8C07FC4B56070 /* PipelineCoordinator+BackgroundActions.swift */,
+				C28F2A21BACDC551B61F2B51 /* PipelineCoordinator+FrameProcessing.swift */,
+				79C782F3C417106B5EAF03A1 /* PipelineCoordinator.swift */,
+				7E493F08070C8F9D8D5D8EFD /* TeleportationCamApp.swift */,
+				CDCA83D03813A249068921D6 /* SoundEffectEngine.swift */,
+				303279805705FF02C92DA935 /* BackgroundEngine.swift */,
+				F0CEF5018CCBD347897FB696 /* BackgroundLightingAdapter.swift */,
+				B907B776083B9BB35EEA7489 /* DynamicBackgroundEngine.swift */,
+				2FE502640BE5CC77018E1BCA /* FixedBackgroundCapturer.swift */,
+				B2EE6576FE097C843B2C862E /* InPlaceRoomScanner.swift */,
+				F476E2ADBF71EF1809408B86 /* PanoramaBackgroundScanner.swift */,
+				8560F1FB9FF9AA414A58C6CF /* CameraDeviceManager.swift */,
+				1CF8B214C96FD3AFAD16BE1B /* CameraEngine.swift */,
+				5718FA137096557F89999349 /* CameraMovementDetector.swift */,
+				3895FCD0171D54E0F3B73302 /* CanonicalTypes.swift */,
+				C0DE9BA2A90237282D222EA3 /* OrientationNormalizer.swift */,
+				FDC479953F84DEB092EE7A5B /* InstantTransmissionEngine.swift */,
+				0432CD0BD2DD3031AF61AAF4 /* GestureGeometry.swift */,
+				EDC2EAF70FF6F7D6BC6B7487 /* GestureStateMachine.swift */,
+				483449BC9913538BABE03DA1 /* AdaptiveQualityController.swift */,
+				EA0A284B45015F75037652CD /* PerformanceMonitor.swift */,
+				22CD3D8BE472A4489E48007A /* PrivacyGuard.swift */,
+				32433AEFB56F740C7469D3B1 /* FrameCompositor.swift */,
+				551EEF7C2585F4B3286F5448 /* TeleportationShaders.metal */,
+				7F3C3F720451B58530DB0D67 /* PersonSegmentationEngine.swift */,
+				5C48EC94913A14B17FC22A0D /* AppSettings.swift */,
+				E39572E57A1192ACD73B9C28 /* SpatialBackgroundEngine.swift */,
+				8FAF6E1EADD3E78B8D26B59E /* SpatialCapabilityChecker.swift */,
+				0890A2B9D05DA232C96C3E3C /* BackgroundRepository.swift */,
+				E4F7CD13B349A6A83C1CC9AC /* VideoExportManager.swift */,
+				15DF010074075B355652ADDC /* LivePreviewView.swift */,
+				EDEBE0EFD797FB8C144ADEDC /* BackgroundManagerView.swift */,
+				A863759A28487B45DDC4B9CF /* GalleryExportView.swift */,
+				9D6A4286841C1053DCACD925 /* HomeCameraView.swift */,
+				282A40A0E634936E65B1938F /* MainTabView.swift */,
+				ED983891C16462D923DCF801 /* SettingsView.swift */,
+				A913F955C6FF9B3C7D6E0A38 /* AppTheme.swift */,
+				0675874D9C15AFF36075DE10 /* AppleVisionProvider.swift */,
+				91CC6F4FF0D9A222D3F0C792 /* MediaPipeVisionAdapter.swift */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B6F43314D0693B2B792DAE17 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				92C5287C4374C91BBB60E834 /* BackgroundTests.swift */,
+				80B3B650181E6986B2410B3E /* GestureTests.swift */,
+				E640C2589C41D76616F27AD6 /* OrientationTests.swift */,
+				6DF4E4AAC1A1BA7E8926030C /* PerformanceTests.swift */,
+				76431D3F105286DFA178AECF /* PrivacyTests.swift */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		423EFCB277D7681AE02FDA70 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DDA957523D5DDDE7CB7A5F03 /* TeleportationCamUITests.swift */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		AC56FEA34320AF0CEBFE18E6 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = DA128D90F866AEE701B7D4C4 /* TeleportationCam */;
+			targetProxy = 11809352A555BC659DD7F622 /* PBXContainerItemProxy */;
+		};
+		8B7B95C538CFBADCE52AE1C8 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = DA128D90F866AEE701B7D4C4 /* TeleportationCam */;
+			targetProxy = FF353E983866995CDA64642B /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		855D4B0C75ECD556474FD8F5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		4E74312DBBD620AE1CB5D771 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		967DE5DAE8F9C3546488D3FD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = D316B3168E48F0A882DDA866 /* Debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				INFOPLIST_FILE = "TeleportationCam/Resources/Info.plist";
+				PRODUCT_BUNDLE_IDENTIFIER = com.vandung.teleportationcam;
+				PRODUCT_NAME = TeleportationCam;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		70A5F3AAC43D0790B57ED51A /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 240128E4B8ADBD5342F8590A /* Release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				INFOPLIST_FILE = "TeleportationCam/Resources/Info.plist";
+				PRODUCT_BUNDLE_IDENTIFIER = com.vandung.teleportationcam;
+				PRODUCT_NAME = TeleportationCam;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		7A6254D73776E919A898BF59 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PRODUCT_BUNDLE_IDENTIFIER = com.vandung.teleportationcam.tests;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TeleportationCam.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/TeleportationCam";
+			};
+			name = Debug;
+		};
+		7EB3E2C335E8159349623C2B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PRODUCT_BUNDLE_IDENTIFIER = com.vandung.teleportationcam.tests;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TeleportationCam.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/TeleportationCam";
+			};
+			name = Release;
+		};
+		78662E23702DBF39DF78050E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PRODUCT_BUNDLE_IDENTIFIER = com.vandung.teleportationcam.uitests;
+				TEST_TARGET_NAME = TeleportationCam;
+			};
+			name = Debug;
+		};
+		6CEB8EF293296580F8CA3F13 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PRODUCT_BUNDLE_IDENTIFIER = com.vandung.teleportationcam.uitests;
+				TEST_TARGET_NAME = TeleportationCam;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3D29D9F3A882C4202964FB56 /* Build configuration list for PBXProject "TeleportationCam" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				855D4B0C75ECD556474FD8F5 /* Debug */,
+				4E74312DBBD620AE1CB5D771 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		23746EFE221170E24101FE05 /* Build configuration list for PBXNativeTarget "TeleportationCam" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				967DE5DAE8F9C3546488D3FD /* Debug */,
+				70A5F3AAC43D0790B57ED51A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D2BE3DDC22BFECC3C59645DA /* Build configuration list for PBXNativeTarget "TeleportationCamTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7A6254D73776E919A898BF59 /* Debug */,
+				7EB3E2C335E8159349623C2B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		EAA76AFA103537F6EE93441F /* Build configuration list for PBXNativeTarget "TeleportationCamUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				78662E23702DBF39DF78050E /* Debug */,
+				6CEB8EF293296580F8CA3F13 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 271192A5C5AF50414E544EC2 /* Project object */;
+}
